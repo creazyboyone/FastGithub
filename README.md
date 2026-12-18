@@ -36,6 +36,10 @@ github加速神器，解决github打不开、用户头像无法加载、releases
 * 准备好docker 18.09, docker-compose.
 * 在源码目录下，有一个docker-compose.yaml 文件，专用于在实际项目中，临时使用github.com源码，而做的demo配置。
 * 根据自己的需要更新docker-compose.yaml中的sample和build镜像即可完成拉github.com源码加速，并基于源码做后续的操作。
+
+#### 2.7 android
+* 按同样的原理重写的安卓客户端（`VpnService` + 用户态 TCP 栈 + 进程内 TLS 中间人），无需 root。
+* 源码与说明见 [android](android/README.md)，构建：JDK 17 + Android SDK 34，`cd android && ./build.sh`。
  
 ### 3 软件功能 
 * 提供域名的纯净IP解析；
